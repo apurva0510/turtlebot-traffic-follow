@@ -1,0 +1,34 @@
+# Compiled python
+__pycache__
+*.pyc
+
+# Virtual environments
+venv/
+
+# ROS 2 build output
+install/
+log/
+build/
+
+# ROS bags
+*.bag
+*.db3
+*.mcap
+
+# Compressed files
+*.ini
+*.gz
+*.zip
+
+# Core files
+core.*
+
+# MacOS Junk
+.DS_Store
+
+# Local training artifacts
+*.cache
+/runs/
+/yolo11n-seg.pt
+
+.venv/

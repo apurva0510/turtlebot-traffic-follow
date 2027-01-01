@@ -1,0 +1,38 @@
+/**:
+  ros__parameters:
+    lane_width_m: 0.7
+    obstacle_clearance_m: 0.5
+    stop_wait_seconds: 3.0
+    target_timeout_seconds: 0.5
+    speed_mps: 0.1
+    output_frame: base_footprint
+    ground_z: 0.0
+    # Measured RGB lens-to-floor height on bot20; overrides TF height for lane projection only.
+    camera_height_override_m: 0.160
+    lookahead_m: 0.75
+    lane_width_tolerance_m: 0.3
+    min_run_pixels: 2
+    sign_confidence: 0.5
+    sign_image_size: 640
+    inference_cpu_threads: 1  # Per process; applied after inference backend setup.
+    sign_device: cpu
+    lane_source: cnn
+    lane_confidence: 0.5
+    lane_image_size: 320
+    lane_device: cpu
+    sign_height_m: 0.07  # Measured height of the printed demo sign.
+    sign_stop_distance_m: 0.3
+    finish_sign_class: do_not_enter
+    finish_distance_m: 0.7
+    recovery_wait_seconds: 0.3
+    sign_rearm_seconds: 2.0
+    waiting_timeout_seconds: 30.0
+    obstacle_release_margin_m: 0.1
+    robot_front_m: 0.18  # Initial estimate; measure from base_footprint.
+    robot_half_width_m: 0.18  # Initial estimate; measure actual footprint.
+    corridor_margin_m: 0.05
+    braking_deceleration_mps2: 0.3  # Initial estimate; verify by stopping tests.
+    max_angular_rps: 0.3
+    # Instructor's Lab 9 correction for the 250x250 camera preview.
+    # Uses principal point (125,125) and a zero-distortion approximation.
+    camera_focal_length_px: 344.0
